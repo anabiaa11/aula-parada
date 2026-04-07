@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monitor de Parada</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>🫀 Monitor de Parada</h1>
+    <div class="heartbeat"></div>
+    <h2 id="timer">00:00</h2>
+    <p id="totalTime"></p>
+  </header>
+
+  <div class="controls">
+    <button class="btn start" onclick="startStop()">▶ Iniciar</button>
+    <button class="btn stop" onclick="stopTimer()">⏹ Finalizar</button>
+    <button class="btn reset" onclick="resetTimer()">🔄 Reset</button>
+  </div>
+
+  <div class="actions">
+    <button onclick="addEvent('RCP iniciada')">💓 RCP</button>
+    <button onclick="addMedication()">💉 Adrenalina</button>
+    <button onclick="addShock()">⚡ Choque</button>
+  </div>
+
+  <div class="timeline" id="timeline"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html
